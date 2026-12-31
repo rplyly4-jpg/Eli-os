@@ -116,9 +116,14 @@ Reboot · About (Eli Dark Signal Technology, version, supported hardware).
 | Board | Status |
 |---|---|
 | **Waveshare ESP32-S3-Touch-AMOLED-1.64** — ESP32-S3R8, 16 MB flash, 8 MB PSRAM, 1.64" 280×456 CO5300 QSPI AMOLED, FT3168 touch, QMI8658 IMU, TF slot, 3.7 V battery | ✅ **Supported — built, flashed and verified on real hardware** |
-| Waveshare ESP32-S3-Touch-AMOLED-1.8 | 🛠️ Same chip family — needs display/pin adaptation and on-device testing before it can be called supported |
-| Waveshare ESP32-S3-Touch-AMOLED-2.06 | 🛠️ Same chip family — adaptation + testing needed |
-| Waveshare ESP32-S3-Touch-AMOLED-2.16 | 🛠️ Same chip family — adaptation + testing needed |
+| Waveshare ESP32-S3-Touch-AMOLED-1.75 — 466×466 CO5300, CST9217 touch, 16 MB / 8 MB | 🛠️ Same chip family — adaptation + testing needed |
+| Waveshare ESP32-S3-Touch-AMOLED-1.8 — 368×448 SH8601/CO5300, FT3168/CST820 touch, 16 MB / 8 MB | 🛠️ Same chip family — needs display/pin adaptation and on-device testing before it can be called supported |
+| Waveshare ESP32-S3-Touch-AMOLED-1.91 — 240×536 RM67162, FT3168 touch, 16 MB / 8 MB | 🛠️ Same chip family — adaptation + testing needed |
+| Waveshare ESP32-S3-Touch-AMOLED-2.06 — 410×502 CO5300, FT3168 touch, 32 MB / 8 MB | 🛠️ Same chip family — adaptation + testing needed |
+| Waveshare ESP32-S3-Touch-AMOLED-2.16 — 480×480 CO5300, CST9220 touch, 16 MB / 8 MB | 🛠️ Same chip family — adaptation + testing needed |
+| Waveshare ESP32-S3-Touch-AMOLED-2.41 — 600×450 RM690B0, FT6336 touch, 16 MB / 8 MB | 🛠️ Same chip family — adaptation + testing needed |
+| LilyGO T-Display-S3 AMOLED — 240×536 RM67162, CST816S touch, 16 MB / 8 MB | 🛠️ Same chip family — adaptation + testing needed |
+| LilyGO T4 S3 — 2.41" 600×450 QSPI AMOLED touch, 16 MB / 8 MB | 🛠️ Same chip family — adaptation + testing needed |
 | Other ESP32-S3 boards with 16 MB flash, PSRAM and a QSPI AMOLED display | 🛠️ Portable in principle — display driver, resolution, touch controller and pin map must be adapted |
 | ESP32-S3 boards with a different display/touch (SPI TFT, different touch chip) | 🔭 Future port — driver and layout work required |
 
