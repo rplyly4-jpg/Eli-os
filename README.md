@@ -1,5 +1,7 @@
 # ELI OS — Eli Dark Signal Technology
 
+![ELI OS running on the Waveshare ESP32-S3-Touch-AMOLED-1.64](docs/media/eli-os-board.jpg)
+
 ![ELI OS menu on a clean black background](docs/images/eli-os-menu-black.webp)
 
 **There was no operating system for this board — so we built one for you.**
